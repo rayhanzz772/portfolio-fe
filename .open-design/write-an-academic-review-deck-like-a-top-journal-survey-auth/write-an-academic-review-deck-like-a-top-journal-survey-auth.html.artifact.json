@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "Write an Academic Review Deck like a Top-Journal Survey Author",
+  "entry": ".open-design/write-an-academic-review-deck-like-a-top-journal-survey-auth/write-an-academic-review-deck-like-a-top-journal-survey-auth.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "standalone",
+    "site",
+    "png",
+    "jpeg",
+    "pdf"
+  ],
+  "supportingFiles": [],
+  "createdAt": "2026-11-02T04:48:38.468Z",
+  "updatedAt": "2026-11-02T04:48:38.468Z",
+  "sourceSkillId": "od:deck:hps-academic-paper",
+  "metadata": {
+    "remixedFrom": "od:deck:hps-academic-paper"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "Build a Designer Portfolio Narrative like a Hiring Bar-Raiser",
+  "entry": ".open-design/build-a-designer-portfolio-narrative-like-a-hiring-bar-raise/build-a-designer-portfolio-narrative-like-a-hiring-bar-raise.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "standalone",
+    "site",
+    "png",
+    "jpeg",
+    "pdf"
+  ],
+  "supportingFiles": [
+    "assets/deck-stage.js"
+  ],
+  "createdAt": "2026-11-02T04:49:12.783Z",
+  "updatedAt": "2026-11-02T04:49:12.783Z",
+  "sourceSkillId": "od:deck:html-ppt-zhangzara-neo-grid-bold:example",
+  "metadata": {
+    "remixedFrom": "od:deck:html-ppt-zhangzara-neo-grid-bold:example"
+  }
+}
