@@ -20,7 +20,7 @@ const projects = [
   },
   {
     slug: "crypta-desktop-app",
-    name: "Crypta Desktop Version",
+    name: "Crypta | Desktop Version",
     type: "Fullstack Developer",
     previewText:
       "Crypta is a secure and efficient for secret management system.",
@@ -29,7 +29,7 @@ const projects = [
     tech: "Express.js, React, PostgreSQL, Electron.js",
     description:
       "Crypta is a sophisticated secret management system engineered to provide a secure, operational vault for sensitive environment variables, API keys, and enterprise credentials. Drawing on my expertise as a Backend Developer, I architected the core infrastructure utilizing Express.js and PostgreSQL to guarantee robust encryption standards both at rest and in transit. The application incorporates stringent role-based access control, comprehensive audit logging capabilities, and automated key integrations essential for rigorous security compliance. Integrating smoothly with a React frontend, my backend implementations ensure that maintaining high security does not adversely impact system performance or developer usability. Through this project, I delivered a centralized platform that profoundly mitigates risk for modern software development teams.",
-    designPreview: ["/photos/crypta/preview1.png"],
+    designPreview: ["/photos/crypta-desktop/preview1.png"],
     workImages: [
       "/photos/crypta-desktop/1.png",
       "/photos/crypta-desktop/3.png",
