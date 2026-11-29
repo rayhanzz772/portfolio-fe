@@ -1,5 +1,25 @@
 const projects = [
   {
+    slug: "hris-desktop",
+    name: "HRIS | Desktop Version",
+    type: "Fullstack Developer",
+    previewText:
+      "HRIS is a comprehensive web-based application designed to streamline and automate HR processes.",
+    date: "2025",
+    role: "Backend Developer",
+    tech: "Next.js, Tauriv2, Express.js, PostgreSQL",
+    description:
+      "HRIS is a comprehensive web-based application meticulously designed to streamline, automate, and modernize traditional HR processes. As a Backend Developer, I engineered robust RESTful APIs using Express.js to securely handle employee records, attendance tracking, and payroll calculations. The underlying architecture leverages PostgreSQL for highly efficient data storage, ensuring complete data integrity for critical business operations. In close collaboration with the React frontend team, I implemented endpoints that feed a seamless, intuitive administrative dashboard. Ultimately, this scalable foundation significantly reduces manual administrative overhead and serves as a powerful enterprise solution for growing organizations.",
+    designPreview: ["/photos/hris-desktop/preview1.png"],
+    workImages: [
+      "/photos/hris-desktop/1.png",
+      "/photos/hris-desktop/2.png",
+      "/photos/hris-desktop/3.png",
+      "/photos/hris-desktop/4.png"
+    ],
+    link: "https://ems.rayhancreative.web.id/",
+  },
+  {
     slug: "hris",
     name: "Human Resource Information System",
     type: "Backend Developer",
