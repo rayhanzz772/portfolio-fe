@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from "react";
 import NavbarButton from '../components/NavbarButton'; // section baru
+import SpaceAnnotation from '../components/SpaceAnnotation';
 import { Link } from 'react-router-dom';
 import logo from '/logo.png';
 
-function Header({ theme = "dark" }) {
+function Header({ theme = "dark", showAnnotation = false }) {
   const [isVisible, setIsVisible] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -190,19 +191,22 @@ return (
             ></span>
           </Link>
 
-          <a
-            href="https://space.rayhanmaulana.cv/"
-            className={navLinkClass}
-          >
-            <span className="transition-transform duration-300 ease-in-out group-hover:translate-x-1">
-              My Space
-            </span>
-            <span
-              className={`absolute left-0 -bottom-0.5 h-[2px] w-0 transition-all duration-300 ease-in-out group-hover:w-full ${
-                theme === "dark" ? "bg-white" : "bg-black"
-              }`}
-            ></span>
-          </a>
+          <span className="relative inline-flex">
+            <a
+              href="https://space.rayhanmaulana.cv/"
+              className={navLinkClass}
+            >
+              <span className="transition-transform duration-300 ease-in-out group-hover:translate-x-1">
+                My Space
+              </span>
+              <span
+                className={`absolute left-0 -bottom-0.5 h-[2px] w-0 transition-all duration-300 ease-in-out group-hover:w-full ${
+                  theme === "dark" ? "bg-white" : "bg-black"
+                }`}
+              ></span>
+            </a>
+            {showAnnotation && <SpaceAnnotation />}
+          </span>
         </div>
 
         <div className="flex items-center justify-end">

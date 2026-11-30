@@ -49,7 +49,7 @@ function Hero() {
         }}
         className="sticky top-0 z-0 sm:px-4 font-helvetica w-full flex flex-col justify-start items-start"
       >
-        <Header theme="light" />
+        <Header theme="light" showAnnotation />
 
         <main
           ref={setRefs}
