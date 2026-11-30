@@ -121,6 +121,27 @@ return (
                 }`}
               />
 
+              <a
+                href="https://space.rayhanmaulana.cv/"
+                onClick={() => setIsMenuOpen(false)}
+                className={navLinkClass}
+              >
+                <span className="transition-transform duration-300 ease-in-out group-hover:translate-x-1">
+                  My Space
+                </span>
+                <span
+                  className={`absolute left-0 -bottom-0.5 h-[2px] w-0 transition-all duration-300 ease-in-out group-hover:w-full ${
+                    theme === "dark" ? "bg-white" : "bg-black"
+                  }`}
+                ></span>
+              </a>
+
+              <div
+                className={`h-px w-full ${
+                  theme === "dark" ? "bg-white/15" : "bg-black/10"
+                }`}
+              />
+
               <div className="mt-1">
                 <NavbarButton $theme={theme} />
               </div>
@@ -168,6 +189,20 @@ return (
               }`}
             ></span>
           </Link>
+
+          <a
+            href="https://space.rayhanmaulana.cv/"
+            className={navLinkClass}
+          >
+            <span className="transition-transform duration-300 ease-in-out group-hover:translate-x-1">
+              My Space
+            </span>
+            <span
+              className={`absolute left-0 -bottom-0.5 h-[2px] w-0 transition-all duration-300 ease-in-out group-hover:w-full ${
+                theme === "dark" ? "bg-white" : "bg-black"
+              }`}
+            ></span>
+          </a>
         </div>
 
         <div className="flex items-center justify-end">
